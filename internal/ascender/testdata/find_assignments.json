@@ -1,0 +1,24 @@
+{
+  "code": 1,
+  "message": "Success",
+  "data": [
+    {
+      "assignment": "Sample Practice",
+      "assignmentNote": "Sample feedback",
+      "category": "Practice",
+      "course": "Sample Algebra",
+      "dueDate": "01/15/27",
+      "failingGrade": true,
+      "grade": "58.50"
+    },
+    {
+      "assignment": "Sample Lab",
+      "assignmentNote": "",
+      "category": "Lab",
+      "course": "Sample Earth Science",
+      "dueDate": "01/16/27",
+      "failingGrade": false,
+      "grade": ""
+    }
+  ]
+}

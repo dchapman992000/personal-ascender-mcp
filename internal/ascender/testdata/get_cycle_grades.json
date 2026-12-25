@@ -1,0 +1,390 @@
+{
+  "previousCycleHeaderSpan": 0,
+  "previousCycleHeaderVisibe": false,
+  "currentCycleHeaderVisibe": false,
+  "cycleRepeat": [
+    0,
+    0
+  ],
+  "code": 0,
+  "message": "Sample",
+  "data": [
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    },
+    {
+      "assessmentType": 0,
+      "courseId": "Sample",
+      "courseName": "Sample",
+      "cycleGrades": [
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        },
+        {
+          "score": "Sample",
+          "cycle": 0,
+          "isCurrentCycle": false,
+          "isFailingGrade": false
+        }
+      ],
+      "nonGradeColSpan": 0,
+      "nonGradeLabelVisibe": false,
+      "nonGradeVisibility": false,
+      "note": "Sample",
+      "period": "Sample",
+      "secondaryMeetingTimeLabelVisibe": false,
+      "studentScheduleItemID": 0,
+      "teacher": "Sample",
+      "withdrawalDate": "Sample",
+      "withdrawn": false
+    }
+  ]
+}
